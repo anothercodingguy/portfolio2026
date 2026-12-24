@@ -1,6 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
   initAccordions();
+  initFooterYear();
   initWritingAbstract();
   initCopyEmail();
   initScrollSpy();
@@ -196,40 +197,23 @@ function initWritingAbstract() {
  * Accordions
  */
 function initAccordions() {
-  const items = document.querySelectorAll('.accordion-item');
-
-  items.forEach(item => {
+  document.querySelectorAll('.accordion-item').forEach(item => {
     const trigger = item.querySelector('.accordion-header');
-    const content = item.querySelector('.accordion-content');
+    if (!trigger) return;
 
-    if (trigger && content) {
-      trigger.addEventListener('click', () => {
-        const isActive = item.classList.contains('active');
-
-        items.forEach(otherItem => {
-          otherItem.classList.remove('active');
-          const otherContent = otherItem.querySelector('.accordion-content');
-          if (otherContent) {
-            otherContent.style.maxHeight = null;
-          }
-          const otherHeader = otherItem.querySelector('.accordion-header');
-          if (otherHeader) {
-            otherHeader.setAttribute('aria-expanded', 'false');
-          }
-        });
-
-        if (!isActive) {
-          item.classList.add('active');
-          trigger.setAttribute('aria-expanded', 'true');
-          content.style.maxHeight = content.scrollHeight + 'px';
-        } else {
-          item.classList.remove('active');
-          trigger.setAttribute('aria-expanded', 'false');
-          content.style.maxHeight = null;
-        }
-      });
-    }
+    trigger.addEventListener('click', () => {
+      const open = item.classList.toggle('active');
+      trigger.setAttribute('aria-expanded', String(open));
+    });
   });
+}
+
+/**
+ * Footer year
+ */
+function initFooterYear() {
+  const year = document.getElementById('footer-year');
+  if (year) year.textContent = new Date().getFullYear();
 }
 
 /**
