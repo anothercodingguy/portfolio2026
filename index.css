@@ -922,6 +922,10 @@ body::before {
   background-color: var(--muted);
 }
 
+.badge-dot-live {
+  background-color: #10b981;
+}
+
 .project-desc {
   font-family: var(--font-sans);
   font-size: 0.875rem;

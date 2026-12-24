@@ -105,9 +105,9 @@
       <!-- Desktop Links -->
       <div class="nav-links" id="nav-links">
         <a href="#intro" class="nav-link active"><span>Home</span></a>
-        <a href="#skills" class="nav-link"><span>Skills</span></a>
         <a href="#experience" class="nav-link"><span>Experience</span></a>
         <a href="#projects" class="nav-link"><span>Projects</span></a>
+        <a href="#skills" class="nav-link"><span>Skills</span></a>
         <a href="#writing" class="nav-link"><span>Writing</span></a>
         <a href="#activity" class="nav-link"><span>Activity</span></a>
         <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="nav-link resume-nav-link"><span>Resume</span></a>
@@ -130,9 +130,9 @@
     <!-- Mobile Dropdown Menu -->
     <div class="mobile-nav" id="mobile-nav">
       <a href="#intro" class="mobile-nav-link">Home</a>
-      <a href="#skills" class="mobile-nav-link">Skills</a>
       <a href="#experience" class="mobile-nav-link">Experience</a>
       <a href="#projects" class="mobile-nav-link">Projects</a>
+      <a href="#skills" class="mobile-nav-link">Skills</a>
       <a href="#writing" class="mobile-nav-link">Writing</a>
       <a href="#activity" class="mobile-nav-link">Activity</a>
       <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="mobile-nav-link">Resume</a>
@@ -236,65 +236,6 @@
         </div>
       </header>
 
-      <!-- SKILLS MATRIX -->
-      <section id="skills" class="section-block border-t-dashed">
-        <h2 class="section-title font-serif">Core Skills & Stack</h2>
-        <div class="skills-grid">
-          <!-- Category 1: Languages -->
-          <div class="skill-category-card border-dashed">
-            <div class="skill-category-header">
-              <span class="category-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
-              <span class="category-title font-mono">LANGUAGES</span>
-            </div>
-            <div class="skills-tag-cloud font-mono">
-              <span class="skill-tag border-dashed">Python</span>
-              <span class="skill-tag border-dashed">TypeScript</span>
-              <span class="skill-tag border-dashed">JavaScript</span>
-              <span class="skill-tag border-dashed">C++</span>
-              <span class="skill-tag border-dashed">SQL</span>
-            </div>
-          </div>
-
-          <!-- Category 2: AI & ML Systems -->
-          <div class="skill-category-card border-dashed">
-            <div class="skill-category-header">
-              <span class="category-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v4M12 11l-6 6M12 11l6 6"/></svg></span>
-              <span class="category-title font-mono">AI & ML SYSTEMS</span>
-            </div>
-            <div class="skills-tag-cloud font-mono">
-              <span class="skill-tag border-dashed">PyTorch</span>
-              <span class="skill-tag border-dashed">Machine Unlearning</span>
-              <span class="skill-tag border-dashed">Tool-Calling Agents</span>
-              <span class="skill-tag border-dashed">RAG Pipelines</span>
-              <span class="skill-tag border-dashed">Embeddings</span>
-              <span class="skill-tag border-dashed">LLM Evals</span>
-              <span class="skill-tag border-dashed">LiveKit</span>
-            </div>
-          </div>
-
-          <!-- Category 3: Backend & Infrastructure -->
-          <div class="skill-category-card border-dashed">
-            <div class="skill-category-header">
-              <span class="category-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><line x1="6" y1="6.5" x2="6.01" y2="6.5"/><line x1="6" y1="17.5" x2="6.01" y2="17.5"/></svg></span>
-              <span class="category-title font-mono">BACKEND & INFRA</span>
-            </div>
-            <div class="skills-tag-cloud font-mono">
-              <span class="skill-tag border-dashed">FastAPI</span>
-              <span class="skill-tag border-dashed">Flask</span>
-              <span class="skill-tag border-dashed">React</span>
-              <span class="skill-tag border-dashed">Next.js</span>
-              <span class="skill-tag border-dashed">PostgreSQL</span>
-              <span class="skill-tag border-dashed">Qdrant</span>
-              <span class="skill-tag border-dashed">Kubernetes</span>
-              <span class="skill-tag border-dashed">Docker</span>
-              <span class="skill-tag border-dashed">OpenTelemetry</span>
-              <span class="skill-tag border-dashed">AWS</span>
-              <span class="skill-tag border-dashed">Prometheus</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <!-- EXPERIENCE -->
       <section id="experience" class="section-block border-t-dashed">
         <h2 class="section-title font-serif">Experience</h2>
@@ -362,14 +303,12 @@
             <a href="https://thepathflow.online/" target="_blank" rel="noopener noreferrer" class="project-banner-link" aria-label="Visit PathFlow live site">
               <div class="project-banner-preview">
                 <img src="pathflow_preview.png" alt="PathFlow dashboard for tracing and debugging AI agents" class="project-preview-img" loading="lazy">
-                <div class="project-banner-overlay">
-                  <span class="banner-tag">● Live</span>
-                </div>
               </div>
             </a>
             <div class="project-details">
               <div class="project-title-row">
                 <h3 class="project-title">PathFlow</h3>
+                <span class="project-badge font-mono border-dashed"><span class="badge-dot badge-dot-live"></span>Live</span>
               </div>
               <p class="project-desc text-muted">Tracing and debugging for AI agents. A dependency-free Python SDK records every LLM call, tool call and retrieval as a span. Nine detectors flag tool loops, retries, timeouts and token spikes, and the dashboard shows each run as a timeline and graph.</p>
               <div class="project-footer">
@@ -395,14 +334,12 @@
             <a href="https://job-match-agent-seven.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-banner-link" aria-label="Visit Job Match Agent live site">
               <div class="project-banner-preview">
                 <img src="job_match_agent_preview.jpg" alt="Job Match Agent UI: a resume turned into a profile, with jobs ranked and explained" class="project-preview-img" loading="lazy">
-                <div class="project-banner-overlay">
-                  <span class="banner-tag">● Live</span>
-                </div>
               </div>
             </a>
             <div class="project-details">
               <div class="project-title-row">
                 <h3 class="project-title">Job Match Agent</h3>
+                <span class="project-badge font-mono border-dashed"><span class="badge-dot badge-dot-live"></span>Live</span>
               </div>
               <p class="project-desc text-muted">Paste a resume and get jobs ranked from a live index of 800+ real listings. On my 20-case eval, semantic search scored 0.54 precision@5 against 0.17 for keyword search, and LLM reranking took it to 0.73. A tool-calling agent refines the list by chat.</p>
               <div class="project-footer">
@@ -428,14 +365,12 @@
             <a href="https://vidhived-ai.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-banner-link" aria-label="Visit Vidhived.ai live site">
               <div class="project-banner-preview">
                 <img src="vidhived_preview.jpg" alt="Vidhived.ai legal document analysis UI" class="project-preview-img" loading="lazy">
-                <div class="project-banner-overlay">
-                  <span class="banner-tag">● Live</span>
-                </div>
               </div>
             </a>
             <div class="project-details">
               <div class="project-title-row">
                 <h3 class="project-title">Vidhived.ai</h3>
+                <span class="project-badge font-mono border-dashed"><span class="badge-dot badge-dot-live"></span>Live</span>
               </div>
               <p class="project-desc text-muted">Upload a contract and every clause gets a risk score and a plain-English explanation. GPT-OSS 120B runs in JSON mode with retries and a fallback model, and clauses are analysed in parallel.</p>
               <div class="project-footer">
@@ -565,6 +500,65 @@
                   </a>
                 </div>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS MATRIX -->
+      <section id="skills" class="section-block border-t-dashed">
+        <h2 class="section-title font-serif">Core Skills & Stack</h2>
+        <div class="skills-grid">
+          <!-- Category 1: Languages -->
+          <div class="skill-category-card border-dashed">
+            <div class="skill-category-header">
+              <span class="category-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+              <span class="category-title font-mono">LANGUAGES</span>
+            </div>
+            <div class="skills-tag-cloud font-mono">
+              <span class="skill-tag border-dashed">Python</span>
+              <span class="skill-tag border-dashed">TypeScript</span>
+              <span class="skill-tag border-dashed">JavaScript</span>
+              <span class="skill-tag border-dashed">C++</span>
+              <span class="skill-tag border-dashed">SQL</span>
+            </div>
+          </div>
+
+          <!-- Category 2: AI & ML Systems -->
+          <div class="skill-category-card border-dashed">
+            <div class="skill-category-header">
+              <span class="category-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v4M12 11l-6 6M12 11l6 6"/></svg></span>
+              <span class="category-title font-mono">AI & ML SYSTEMS</span>
+            </div>
+            <div class="skills-tag-cloud font-mono">
+              <span class="skill-tag border-dashed">PyTorch</span>
+              <span class="skill-tag border-dashed">Machine Unlearning</span>
+              <span class="skill-tag border-dashed">Tool-Calling Agents</span>
+              <span class="skill-tag border-dashed">RAG Pipelines</span>
+              <span class="skill-tag border-dashed">Embeddings</span>
+              <span class="skill-tag border-dashed">LLM Evals</span>
+              <span class="skill-tag border-dashed">LiveKit</span>
+            </div>
+          </div>
+
+          <!-- Category 3: Backend & Infrastructure -->
+          <div class="skill-category-card border-dashed">
+            <div class="skill-category-header">
+              <span class="category-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><line x1="6" y1="6.5" x2="6.01" y2="6.5"/><line x1="6" y1="17.5" x2="6.01" y2="17.5"/></svg></span>
+              <span class="category-title font-mono">BACKEND & INFRA</span>
+            </div>
+            <div class="skills-tag-cloud font-mono">
+              <span class="skill-tag border-dashed">FastAPI</span>
+              <span class="skill-tag border-dashed">Flask</span>
+              <span class="skill-tag border-dashed">React</span>
+              <span class="skill-tag border-dashed">Next.js</span>
+              <span class="skill-tag border-dashed">PostgreSQL</span>
+              <span class="skill-tag border-dashed">Qdrant</span>
+              <span class="skill-tag border-dashed">Kubernetes</span>
+              <span class="skill-tag border-dashed">Docker</span>
+              <span class="skill-tag border-dashed">OpenTelemetry</span>
+              <span class="skill-tag border-dashed">AWS</span>
+              <span class="skill-tag border-dashed">Prometheus</span>
             </div>
           </div>
         </div>
